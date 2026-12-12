@@ -98,3 +98,12 @@ ai-website-summarizer/
 ## 📄 License
 
 This project is licensed under the **MIT License**.
+
+---
+
+## 🤝 Connect
+
+I am Mitadru Deb, a Data Analyst working with Python, SQL, Power BI and Generative AI. Feedback and questions are welcome.
+
+- LinkedIn: [linkedin.com/in/mitadrudeb](https://www.linkedin.com/in/mitadrudeb/)
+- GitHub: [github.com/mitadrudeb](https://github.com/mitadrudeb)
